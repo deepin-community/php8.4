@@ -1,3 +1,43 @@
+php8.4 (8.4.29-1~deb13u1) trixie-security; urgency=high
+
+  [ Theral Mackey ]
+  * Dont serve php as plaintext, if we turn off php engine
+
+  [ Ondřej Surý ]
+  * New upstream version 8.4.29
+   + [CVE-2026-151113] PHP Apache module use-after-free during internal
+     redirects.
+   + [CVE-2026-150630] PHP Apache module memory corruption after an
+     included script is aborted.
+   + [CVE-2024-8928] Temporary files left behind by aborted requests can
+     fill the disk.
+   + [CVE-2026-150739] Unbounded loop in DateTimeZone::getTransitions()
+     can lead to denial of service.
+   + [CVE-2026-150387] PHP-FPM sample status page XSS via status values
+     inserted as HTML.
+   + [CVE-2026-151070] MySQL string escaping bypass with the gb18030
+     charset can lead to SQL injection.
+   + [CVE-2026-151083] Mysqlnd over-reads in greeting and column
+     definition packets.
+   + [CVE-2026-150691] JIT memory corruption after a process is terminated
+     during a compilation.
+   + [CVE-2026-150690] OPcache shared cache type confusion can crash PHP
+     workers.
+   + [CVE-2026-151112] PDO Firebird BLOB fetch can return uninitialized
+     memory.
+   + [CVE-2026-150728] Session files handler leaks path existence in
+     strict mode.
+   + [CVE-2026-151055] SOAP WSDL schema attribute that refers to itself
+     can crash PHP.
+   + [CVE-2026-151056] SOAP WSDL schema group references resolved without
+     a depth limit can crash PHP.
+   + [CVE-2026-128988] Shell escaping bypass with legacy charsets can lead
+     to command injection.
+   + [CVE-2026-150185] Stale multibyte state in shell escaping can hang
+     requests on ZTS builds.
+
+ -- Ondřej Surý <ondrej@debian.org>  Thu, 17 Dec 2026 08:02:15 +0100
+
 php8.4 (8.4.28-1~deb13u1) trixie-security; urgency=high
 
   * New upstream version 8.4.28
